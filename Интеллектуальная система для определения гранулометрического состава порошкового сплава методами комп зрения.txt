@@ -1,12 +1,6 @@
 # -*- coding: utf-8 -*-
 """
 WC-Co Analyzer — Интеллектуальный анализ порошковых материалов.
-
-Зависимости (для Colab/терминала):
-  pip install git+https://github.com/facebookresearch/segment-anything.git
-  pip install opencv-python pycocotools matplotlib onnx onnxruntime
-  wget https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth
-
 Запуск:  python приложение.py
 """
 
