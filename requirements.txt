@@ -1,0 +1,14 @@
+numpy>=1.24
+pandas>=2.0
+opencv-python>=4.8
+Pillow>=10.0
+matplotlib>=3.7
+seaborn>=0.12
+scipy>=1.10
+scikit-learn>=1.2
+openpyxl>=3.1
+
+# Сегментация частиц моделью SAM (опционально: без неё приложение
+# автоматически переходит на резервную сегментацию OpenCV по порогу Оцу).
+torch>=2.0
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
